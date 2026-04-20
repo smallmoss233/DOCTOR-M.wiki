@@ -1,1 +1,1 @@
-欢迎来到 DOCTOR M 维基页面！ / Welcome to the DOCTOR M wiki page!
+Welcome to the DOCTOR M wiki page!
