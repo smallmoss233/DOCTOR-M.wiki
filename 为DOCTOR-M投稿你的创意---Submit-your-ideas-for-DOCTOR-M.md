@@ -1,5 +1,0 @@
-如果你有自制的内饰/音速起子/外观/控制台想要提交给DOCTOR M，或者为DOCTOR M制作了新的翻译等，你可以遵循下面的流程来提交你的作品 / If you have custom interiors/sonic screwdrivers/exteriors/consoles you'd like to submit to DOCTOR M, or if you've created new translations for DOCTOR M, you can follow the process below to submit your work.
-
-内饰：使用结构方块或Create模组的蓝图将你的作品保存为NBT文件，在issues处打开一个新的issues，然后将你的NBT文件与已经裁剪好了的方形预览图（强制要求为.png格式，且必须裁剪为长宽一样）一并上传，记得附上你的内饰名字 / Interior: Use structure blocks or blueprints from the Create mod to save your work as an NBT file. Open a new issue in the issues section, then upload your NBT file along with a cropped square preview image (must be in .png format and cropped to equal width and height). Remember to include the name of your interior.
-
-翻译：打开一个issues，然后将你的译文写进一个txt或json里，将其上传并标注上传的译文是那个国家的语言 / Translation: Open an issue, write your translation into a txt or json file, upload it, and indicate which country's language the uploaded translation is for.
