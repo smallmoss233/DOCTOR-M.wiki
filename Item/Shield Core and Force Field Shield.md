@@ -11,6 +11,14 @@ DOCTOR M provides two pieces of defensive gear that work in tandem:
 
 ---
 
+## Obtaining
+
+*Type 103 TARDIS Trades*
+
+*Recipe Synthesis*
+
+---
+
 ## Table of Contents
 
 - [Damage Priority Pipeline](#damage-priority-pipeline)

@@ -22,7 +22,7 @@ The **De-Mat Gun** is a single-shot, high-consequence energy weapon derived from
 
 ## Obtaining
 
-*(Add your crafting recipe, creative tab placement, or loot source here.)*
+*Blueprint*
 
 ---
 

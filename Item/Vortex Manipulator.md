@@ -25,7 +25,7 @@ The **Vortex Manipulator** is a handheld teleportation device that allows player
 
 ## Obtaining
 
-*(Add your crafting recipe or loot table info here.)*
+*103trades*
 
 ---
 

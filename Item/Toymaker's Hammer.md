@@ -20,7 +20,7 @@ The **Toymaker's Hammer** is a single-use creative tool capable of performing th
 
 ## Obtaining
 
-*(Add your crafting recipe, loot table, or creative tab placement here.)*
+*None*
 
 ---
 
