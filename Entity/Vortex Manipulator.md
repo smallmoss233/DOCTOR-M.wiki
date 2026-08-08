@@ -60,7 +60,7 @@ Right-click with the Vortex Manipulator to open its interface.
 ┌─────────────────────────────────────┐
 │         Vortex Manipulator          │
 │                                     │
-│  [Z]          <  [Dimension]  >    │
+│  [Z]          <  [Dimension]  >     │
 │  [Y]          [Set to Current]      │
 │  [X]          [Set to Previous]     │
 │                                     │
