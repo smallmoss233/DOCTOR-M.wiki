@@ -1,16 +1,19 @@
-# Marian Jin
+# Marian.Jin (玛丽安·谨)
 
-&gt; **⚠️ Not a TARDIS:** Despite any legacy naming, Marian is **not** a Type-103 TARDIS. She is her own entity—a wandering merchant with a temper.
+&gt; **⚠️ Classification Note:** Marian is **not** a Type-103 TARDIS. She is **not** a Time Lord. She is a **humanoid lifeform** of unknown origin. The Time Lords, in their arrogance, roughly classify her as a **"Type 103W TARDIS"**—a label she tolerates but never asked for.
 
-Marian is a wandering merchant who spawns in **Snowy Biomes**, with a **significantly higher spawn rate** in the **Trenzalore Dimension**. She is slow-moving, heavily armored, and deceptively fragile-looking.  
-**Do not hit her.** She will remember. For a very long time.
+Marian is a wandering merchant who spawns in **Snowy Biomes**, with a **significantly higher spawn rate** in the **Trenzalore Dimension**. She is slow-moving, physically fragile, and carries the temperament of a spoiled child who happens to command **causality itself**.
+
+&gt; 💀 **She is fragile. She is vindictive. And she will tell her dad.**
 
 ---
 
 ## Table of Contents
 
 - [Spawning](#spawning)
-- [Core Trait: She Never Forgets](#core-trait-she-never-forgets)
+- [Lore & Origin](#lore--origin)
+- [Core Trait: Causality & Grudges](#core-trait-causality--grudges)
+- [Personality](#personality)
 - [Attributes](#attributes)
 - [Behavior & AI](#behavior--ai)
 - [Retaliation](#retaliation)
@@ -28,38 +31,46 @@ Marian is a wandering merchant who spawns in **Snowy Biomes**, with a **signific
 | **Snowy Biomes** | Standard |
 | **Trenzalore Dimension** | **Much higher** |
 
-If you want to find her, search the frozen wastes—especially on Trenzalore.
+---
+
+## Lore & Origin
+
+Marian has **no known origin**. She was raised by an adoptive mother and has no memory of where she came from. What she does have is a **Type 50 TARDIS** that serves as her personal transport, a chip on her shoulder, and a mastery over **causality manipulation** that makes most Time Lords nervous.
+
+The Time Lords, unable to file her under anything they understand, slapped the designation **"Type 103W"** on her records. She finds this deeply annoying.
+
+Her closest friend is **Mary Jin** (玛丽·谨).
 
 ---
 
-## Core Trait: She Never Forgets
+## Core Trait: Causality & Grudges
 
-Marian's defining feature is her **grudge system**. She is not like other mobs that forgive and forget after a few seconds.
+Marian's defining feature is not her merchandise—it is her **causality control** and her **ironclad memory** for slights. She is physically fragile, but reality itself bends when she is angry.
 
 ### The Grudge Timeline
 
 | Phase | Duration | What Happens |
 |-------|----------|--------------|
-| **Memory Window** | **2 in-game days** (48,000 ticks) | She remembers your UUID. Any further attacks during this window count as *continued aggression*, not a new incident. |
-| **Anger State** | **6 minutes** (7,200 ticks) | Triggered on the first hit. During this time she is **completely enraged**: she will lock onto you, refuse to trade, and escalate her warnings. |
+| **Memory Window** | **2 in-game days** (48,000 ticks) | She remembers your UUID. Any further attacks during this window count as *continued aggression*. |
+| **Anger State** | **6 minutes** (7,200 ticks) | Triggered on the first hit. During this time she is **completely enraged**: she locks onto you, refuses to trade, and escalates her warnings. |
 | **Cooldown** | 1 second (20 ticks) | Minimum time between retaliations. |
 
 ### The Three-Strike Rule
 
-Marian does not immediately obliterate you. She gives you chances to stop. But only three.
+Marian gives you exactly three chances to stop being an idiot.
 
 | Strike | Her Reaction |
 |--------|--------------|
-| **1st Hit** | Enters **Anger State**. Sends a **Stage 1** dialogue line. If you are a player, she has a 30% chance to mutter a hurt reaction. |
-| **2nd Hit** | Sends a **Stage 2** warning. This is your last chance to walk away. |
-| **3rd Hit** | Sends a **Stage 3** line—and **unleashes full retaliation**. There is no fourth warning. |
+| **1st Hit** | Enters **Anger State**. Sends a **Stage 1** line—whiny, wounded, and warning you. |
+| **2nd Hit** | Sends a **Stage 2** line—she is actually mad now, and the threats become surreal. |
+| **3rd Hit** | Sends a **Stage 3** line—and **unleashes causal retaliation**. No fourth chances. |
 
 ### What "Angry" Means
 
 While Marian is angry:
-- ❌ **She will not trade with you.** No matter how much you right-click, you will only get angry dialogue.
+- ❌ **She will not trade with you.** No matter how much you right-click, you only get angry dialogue.
 - ⚔️ **She targets you.** Her AI state switches to `COMBAT`.
-- 🧠 **She remembers.** Even if you run away and come back 10 minutes later, if the 2-day memory window is still active, she will pick up where she left off.
+- 🧠 **She remembers.** Even if you run away and come back 10 minutes later, if the 2-day memory window is still active, she picks up where she left off.
 
 ### Calming Down
 
@@ -70,22 +81,39 @@ Marian only calms down after **6 consecutive minutes without taking damage from 
 - Returns to `IDLE`
 - **May** consider trading again (if the memory window has expired)
 
-&gt; 💀 **Bottom line:** If you hit Marian once, you have made an enemy for the next two in-game days. Do not expect customer service.
+&gt; 💀 **Bottom line:** She has no armor. She cannot take a punch. But she can unravel your timeline, and she will hold a grudge for two full days.
+
+---
+
+## Personality
+
+Marian's dialogue reveals a layered personality:
+
+| Mood | Traits |
+|------|--------|
+| **Peaceful** | Tsundere merchant. Haughty, impatient, but secretly willing to give you a "99% discount" if she is in a good mood. |
+| **Stage 1 (Hurt)** | Childish and wounded. She whines, she pouts, she threatens to tell her father. She acts like a kid who scraped her knee. |
+| **Stage 2 (Angry)** | Escalating tantrum. She threatens to turn you into a frog, delete you from history, or summon her dad. The threats are absurd, but her tone is serious. |
+| **Stage 3 (Enraged)** | Unhinged. She screams, she cries, she locks you in a corner of time itself. The childish veneer drops—she is genuinely dangerous. |
+| **Hurt Reactions** | Quiet, teary vindictiveness. She promises to remember you. She promises to make you a "time ghost." |
+| **Retaliation Flavor** | Her attacks are framed as **causality violations**—reality collapsing, paradoxes yanking you around, time vortexes teaching you "respect." |
+
+&gt; She is, in short, a **brat with godlike powers**—and a very short fuse.
 
 ---
 
 ## Attributes
 
-Do not let her merchant role fool you. Marian is built like a tank and hits like one too.
+Marian is slow and fragile. Her body is not her weapon—causality is.
 
 | Attribute | Value |
 |-----------|-------|
 | Max Health | 20 HP (10 hearts) |
-| Movement Speed | 0.1 *(Extremely slow—she does not chase, she endures)* |
+| Movement Speed | 0.1 *(Extremely slow)* |
 | Attack Damage | 4 HP |
 | Follow Range | 32 blocks |
-| Knockback Resistance | 0.8 *(You will not push her around)* |
-| Armor | 8.0 *(She wears something heavy under that coat)* |
+
+&gt; She cannot take a hit. She does not need to. She will simply rewrite the conditions of your existence until you apologize.
 
 ---
 
@@ -104,20 +132,20 @@ Do not let her merchant role fool you. Marian is built like a tank and hits like
 | `IDLE` | Default. Roaming, observing, waiting for customers. |
 | `TRADING` | Engaged in commerce. |
 | `COMBAT` | Angered. Has a target and is counting your mistakes. |
-| `RETALIATING` | Currently executing a counter-attack. |
+| `RETALIATING` | Currently executing a causal counter-attack. |
 
 ---
 
 ## Retaliation
 
-If you reach Strike 3, Marian does not simply hit back. She executes a **three-part combo** designed to make you regret every life choice that led you to this moment.
+If you reach Strike 3, Marian does not punch you. She **edits you out of the local timeline**.
 
 ### Part 1: Paradox Damage
 - **Formula:** `20% of your max health + 8.0` magic damage
-- Ignores armor. Hurts everyone equally.
+- Ignores armor. This is not a physical blow—it is a **causality strike**, a localized unraveling of your personal timeline.
 
 ### Part 2: Debuff Overload
-A cascading stack of status effects:
+A cascading stack of status effects as your biology forgets how to function:
 - **Wither** (6s, Lv1)
 - **Slowness** (15s, Lv2)
 - **Weakness** (15s, Lv1)
@@ -126,15 +154,15 @@ A cascading stack of status effects:
 - **Mining Fatigue** (20s, Lv2)
 - **Hunger** (10s, Lv1)
 
-&gt; Non-player mobs only receive Wither and Slowness. Marian reserves the full cocktail for players.
+&gt; Non-player mobs only receive Wither and Slowness. Marian reserves the full existential collapse for players.
 
-### Part 3: Random Teleport Punishment
+### Part 3: Random Causal Punishment
 
 | Attack | Effect |
 |--------|--------|
-| **Vortex Banishment** | Teleports you to the `ait:time_vortex` dimension at Y=350. Additional Wither, Slowness, Weakness, and Blindness. |
-| **High Altitude Drop** | Teleports you **80–130 blocks straight up**. Inflicts Nausea. **No Slow Falling.** You fall. |
-| **Paradox Pull** | Yanks you directly in front of her face. Inflicts **Slowness III** (5s) and Nausea (6s). |
+| **Vortex Banishment** | Teleports you to the `ait:time_vortex` dimension at Y=350. Additional Wither, Slowness, Weakness, and Blindness. *"Time vortex will teach you what respect means."* |
+| **High Altitude Drop** | Teleports you **80–130 blocks straight up**. Inflicts Nausea. **No Slow Falling.** *"Go play in the sky!"* |
+| **Paradox Pull** | Yanks you directly in front of her face. Inflicts **Slowness III** (5s) and Nausea (6s). *"Don't even think about running!"* |
 
 **Visuals:** Reverse portal particles and a Wither ambient sound.
 
@@ -142,19 +170,19 @@ A cascading stack of status effects:
 
 ## Trading
 
-Marian is a merchant. When she is not trying to kill you, she sells goods.
+Marian is a merchant. When she is not rewriting your biology, she sells goods.
 
 ### How to Trade
 | Input | Result |
 |-------|--------|
-| **Right-click** | Peaceful greeting → trade list displayed → hint to sneak-trade |
-| **Sneak + Right-click** | Attempts to trade using your held item |
+| **Right-click** | Tsundere greeting → trade list displayed → hint to sneak-trade |
+| **Sneak + Right-click** | Executes the trade directly |
 
 ### Trade Mechanics
 - Pool loaded from **`marian_trade.json`**
 - Refreshes **once per in-game day**
 - Matches held item type and quantity
-- If multiple offers match, she prioritizes the one requiring the **most items** (best value for her)
+- If multiple offers match, she picks the one requiring the **most items** (best value for her)
 - **No trading while angry.** Period.
 
 ---
@@ -185,19 +213,23 @@ Hardcoded flavor lines:
 ## Advancement
 
 | Advancement | ID | Unlock Condition |
-|-------------|----|------------------|
+|-------------|----|---------------|
 | **Little Wandering Merchant** | `doctor_m:marian_trade` | Successfully complete a trade with Marian |
 
 ---
 
 ## Trivia
 
-- **Not a TARDIS.** She is her own entity. The old class name is a historical artifact.
-- **Extremely slow** (speed 0.1) but **immovable** (0.8 knockback resistance). She stands her ground.
+- **Not a TARDIS, not a Time Lord.** She is a humanoid lifeform. The Time Lords call her "Type 103W" because they do not know what else to call her.
+- **No known origin.** She was raised by an adoptive mother and has no memory of her birthplace.
+- **Type 50 TARDIS.** She owns one. It is her personal ride, her shop on wheels, and her home.
+- **Author's daughter.** Yes, really. She is the creator's OC daughter, and yes, that is why she has causality powers and a short fuse. The "dad" she threatens to tell is the developer.
+- **Friend of Mary Jin.** Her closest companion is 玛丽·谨 (Mary Jin).
+- **Extremely slow** (speed 0.1) and physically fragile. Her power lies entirely in her paradox manipulation and her memory.
 - **No safety net.** Unlike the Type-103 TARDIS, Marian's high-altitude attack does **not** grant Slow Falling.
 - **Two-day memory.** Even if she calms down after 6 minutes, she still remembers you for 2 full in-game days. Hit her again during that window, and the aggression count resumes where it left off.
-- **Internal name constant:** `NAME_MARIAN` is hardcoded to `"玛丽安"`.
+- **Internal name constant:** `NAME_MARIAN` is set to `"玛丽安"`.
 
 ---
 
-&gt; 📌 **Last Updated:** Based on `Marian_Jin.kt` source code.
+&gt; 📌 **Last Updated:** Based on `Marian_Jin.kt` source code and lore documents.
