@@ -56,6 +56,7 @@ Right-click with the Vortex Manipulator to open its interface.
 
 ### Layout
 
+<pre>
 ┌─────────────────────────────────────┐
 │         Vortex Manipulator          │
 │                                     │
@@ -68,7 +69,7 @@ Right-click with the Vortex Manipulator to open its interface.
 │                                     │
 │       [Close]      [GO]             │
 └─────────────────────────────────────┘
-
+</pre>
 
 ### Controls
 
