@@ -6,16 +6,6 @@ This wiki covers everything from sentient TARDIS entities to handheld vortex man
 
 ---
 
-## 🚀 Start Here
-
-| | |
-|:---|:---|
-| **[TARDIS Types](TARDIS-Types)** | An overview of custom TARDIS variants added by the mod. |
-| **[Type-103 TARDIS](Entity103Tardis)** | Five personalities, five ways to die (or trade). |
-| **[Item Usage Tutorials](Items-Overview)** | How to use the mod's key items without blowing yourself up. |
-
----
-
 ## 📖 Browse by Category
 
 ### 🧬 Entities
