@@ -14,7 +14,7 @@ Sentient machines and wandering merchants that inhabit your world.
 | Entity | Description |
 |--------|-------------|
 | **[Type-103 TARDIS](Entity103Tardis)** | A humanoid TARDIS with five distinct personalities. Spawns in snowy biomes. |
-| **[Marian Jin](Marian-Jin)** | A wandering merchant who is **not** a TARDIS, despite the legacy class name. Extremely slow, heavily armored, and **very** vindictive. |
+| **[Marian Jin](Marian.Jin)** | A wandering merchant who is **not** a TARDIS, despite the legacy class name. Extremely slow, heavily armored, and **very** vindictive. |
 
 ### 🛠️ Items & Equipment
 Tools, weapons, and defensive gear for the aspiring time traveler.
