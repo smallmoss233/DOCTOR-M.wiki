@@ -22,8 +22,8 @@ Tools, weapons, and defensive gear for the aspiring time traveler.
 | Item | Type | Description |
 |------|------|-------------|
 | **[Vortex Manipulator](Vortex-Manipulator)** | Teleportation device | Cross-dimensional travel with fuel & overheat management. Break it and wait 3 days. |
-| **[Shield Core](Defensive-Equipment)** | Trinket | Passive damage absorption. Recharges automatically. |
-| **[Force Field Shield](Defensive-Equipment)** | Handheld | Active spherical barrier that repels entities and destroys projectiles. |
+| **[Shield Core](Shield-Core-and-Force-Field-Shield)** | Trinket | Passive damage absorption. Recharges automatically. |
+| **[Force Field Shield](Shield-Core-and-Force-Field-Shield)** | Handheld | Active spherical barrier that repels entities and destroys projectiles. |
 | **[Toymaker's Hammer](Toymakers-Hammer)** | Creative Tool | Clone any TARDIS—interior, entities, and all—with a single swing. |
 | **[De-Mat Gun](DeMat-Gun)** | Weapon | Erases targets from existence. Against players, it performs a **total character wipe**. |
 
