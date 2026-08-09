@@ -11,9 +11,9 @@ This wiki covers everything from sentient TARDIS entities to handheld vortex man
 ### 🧬 Entities
 Sentient machines and wandering merchants that inhabit your world.
 
-| Entity | Description |
-|--------|-------------|
-| **[Type-103 TARDIS](Entity103Tardis)** | A humanoid TARDIS with five distinct personalities. Spawns in snowy biomes. |
+| Entity                                     | Description |
+|--------------------------------------------|-------------|
+| **[Type-103 TARDIS](Type-103-TARDIS)**     | A humanoid TARDIS with five distinct personalities. Spawns in snowy biomes. |
 | **[玛丽安.谨（Marian.Jin）](玛丽安.谨（Marian.Jin）)** | A wandering merchant who is **not** a TARDIS, despite the legacy class name. Extremely slow, heavily armored, and **very** vindictive. |
 
 ### 🛠️ Items & Equipment
